@@ -46,12 +46,22 @@ const Projects = () => {
     // }
 
     {
+      title: "An Integrated Transformer Architecture with Mobile Application for Rainfall and Flood Prediction by Leveraging Time-Correlation for Empowering Indian Farmers",
+      status: "Ongoing",
+      funding: " MeitY, Govt of India",
+      duration: "2026-2029",
+      description: "",
+      team: ["Dr. Nitin Singh Singha", "Dr. Prashant Kumar"],
+      amount: "₹96.16 Lakh"
+},
+    {
       title: "Extended Forecast of Wind-Wave Parameter along the Indian Coastline using Multi-Task Machine Learning Model",
       status: "Ongoing",
       funding: " INCOIS, MoES, Govt of India",
       duration: "2024-2026",
       description: "",
-      team: ["Dr. Prashant Kumar"]
+      team: ["Dr. Prashant Kumar"],
+      amount: "₹17.03 Lakh"
 },
 {
       title: "Projection of Wave Power in Indian Ocean and its Utilization along the Coastal Regions",
@@ -59,7 +69,8 @@ const Projects = () => {
       funding: " SERB DST Govt. of India",
       duration: "2022-2025",
       description: "",
-      team: ["Dr. Prashant Kumar"]
+      team: ["Dr. Prashant Kumar"],
+      amount: "₹24.50 Lakh"
 },
 {
       title: "Influence of natural climate variability over Indian ocean wave climate accessed by re-analysis and CMIP5 model data",
@@ -67,7 +78,8 @@ const Projects = () => {
       funding: " Ministry of Earth Sciences (MoES)",
       duration: "2018-2022",
       description: "",
-      team: ["Dr. Prashant Kumar"]
+      team: ["Dr. Prashant Kumar"],
+      amount: "₹34.00 Lakh"
 },
 {
       title: "Modeling and simulation of moored ship motion in Paradip port under the resonance conditions for multidirectional random waves",
@@ -75,8 +87,9 @@ const Projects = () => {
       funding: " SERB DST",
       duration: "2017-2020",
       description: "",
-      team: ["Dr. Prashant Kumar"]
-}
+      team: ["Dr. Prashant Kumar"],
+      amount: null
+},
   ];
 
   return (
@@ -115,7 +128,17 @@ const Projects = () => {
                 </div>
                 <div>
                   <span className="font-semibold">Principal Investigator: </span>
-                  <span className="text-muted-foreground">{project.team.join(", ")}</span>
+                  <span className="text-muted-foreground">{project.team[0]}</span>
+                </div>
+                {project.team[1] &&(
+                  <div>
+                    <span className="font-semibold">Co-Principal Investigator: </span>
+                    <span className="text-muted-foreground">{project.team[1]}</span>
+                  </div>
+                  )}
+                  <div>
+                  <span className="font-semibold">Amount Sanctioned: </span>
+                  <span className="text-muted-foreground">{project.amount}</span>
                 </div>
               </div>
             </CardContent>

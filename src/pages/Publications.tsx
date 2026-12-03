@@ -323,7 +323,14 @@ const Publications = () => {
 // },
 //   ];
       const publications = [
-        {
+      {
+        title: "Projections of Wind-sea and Swell generated Wave Power across the Indian Ocean under Future Emission Scenarios",
+        authors: "Yadav, A., Kumar, P., Balakrishnan, T.M. et al.",
+        venue: "Ocean Dynamics",
+        year: 2026,
+        link: "https://doi.org/10.1007/s10236-026-01877-6"
+      },
+      {
         title: "Enhancing Electric Vehcile Route Transparency Using Explainable AI Integrated Quantum Deep Reinforcement Learning framework for Green Transportation",
         authors: "Jain, Shweta & Kumar, Prashant & Aggarwal, Rishit & , Rajni & Kamranzad, Bahareh. ",
         venue: "2026 IEEE Applied Sensing Conference (APSCON)",
